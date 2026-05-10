@@ -57,7 +57,7 @@ const Login = () => {
             Manage your daily tasks, collaborate with your team, and stay on top of your projects with ease.
           </p>
           
-          <div className="flex gap-6 mt-8">
+          {/* <div className="flex gap-6 mt-8">
             <div className="bg-white/10 backdrop-blur rounded-xl px-5 py-3 hover:bg-white/20 transition-colors">
               <p className="text-2xl font-bold">📋</p>
               <p className="text-sm text-white/80 mt-1 font-medium">Track Progress</p>
@@ -70,7 +70,7 @@ const Login = () => {
               <p className="text-2xl font-bold">🚀</p>
               <p className="text-sm text-white/80 mt-1 font-medium">Deliver</p>
             </div>
-          </div>
+          </div> */}
         </div>
         
         <div className="relative text-sm text-white/60 font-medium">© {new Date().getFullYear()} TaskFlow Inc.</div>
