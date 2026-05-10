@@ -1,65 +1,18 @@
 # 🗓️ LeaveSync — Employee Leave Management System
 
-![LeaveSync Banner](https://img.shields.io/badge/LeaveSync-Employee%20Leave%20Management-4F46E5?style=for-the-badge)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi)
-![MySQL](https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 
-> A professional, full-stack Employee Leave Management System built for small companies (~50 employees). Automates the entire leave request and approval workflow with role-based access for Employees and Managers.
+> This application provides a centralized platform where teams can manage projects end-to-end. It supports user authentication, project creation, task assignment, and real-time progress tracking through a role-aware system distinguishing Admins from Members.
 
 ---
-
-## 📌 Table of Contents
-
-- [About the Project](#-about-the-project)
-- [Features](#-features)
-- [Tech Stack](#-tech-stack)
-- [Project Structure](#-project-structure)
-- [Database Schema](#-database-schema)
-- [API Endpoints](#-api-endpoints)
-- [Getting Started](#-getting-started)
-- [Environment Variables](#-environment-variables)
-- [Running the Project](#-running-the-project)
-- [Role-Based Access](#-role-based-access)
-- [Screenshots](#-screenshots)
-- [Author](#-author)
-
+## What It Does
+ 
+- **Sign up and log in** — each user gets their own account with a secure session
+- **Create projects** — admins can create a new project and add teammates to it
+- **Manage tasks** — tasks can be created inside a project, assigned to a member, given a deadline, and updated as work progresses
+- **Role-based access** — not everyone should be able to do everything; admins manage the project while members focus on their assigned work
+- **Dashboard view** — see all your tasks, what's pending, what's done, and what's already overdue
 ---
 
-## 📖 About the Project
-
-**LeaveSync** is a full-stack web application that streamlines employee leave management for small organizations. It replaces manual leave tracking with a clean, automated system where employees can apply for leave and managers can approve or reject requests — all in one place.
-
-This project was built as a company assignment to demonstrate full-stack development skills using modern web technologies.
-
----
-
-## ✨ Features
-
-### 👤 Employee
-- Secure Signup & Login with JWT Authentication
-- Apply for leave (Vacation, Sick, Casual, Other)
-- View personal leave balances with progress bars
-- Track all submitted requests and their status
-- Cancel pending leave requests
-- View company-wide leave calendar
-
-### 👔 Manager
-- View and manage all employee leave requests
-- Approve ✅ or Reject ❌ requests with comments
-- View all employee leave balances
-- Dashboard with key stats (pending, approved, rejected)
-- Full team leave calendar view
-- Filter requests by status, employee name, leave type
-
-### 🔐 Security
-- JWT-based authentication
-- Role-based route protection (Employee vs Manager)
-- Bcrypt password hashing
-- Protected API endpoints with role verification
-
----
 
 ## 🛠️ Tech Stack
 
@@ -91,6 +44,7 @@ This project was built as a company assignment to demonstrate full-stack develop
 |---|---|
 | MySQL | Relational Database |
 
+
 ### IDE
 | Tool | Purpose |
 |---|---|
@@ -101,7 +55,7 @@ This project was built as a company assignment to demonstrate full-stack develop
 ## 📁 Project Structure
 
 ```
-leave-management/
+project-management-system/
 │
 ├── backend/                          # FastAPI Backend
 │   ├── main.py                       # App entry point + CORS setup
@@ -117,7 +71,8 @@ leave-management/
 │       ├── leave_routes.py           # Employee leave APIs
 │       └── manager_routes.py         # Manager APIs
 │
-└── frontend/                         # React Frontend
+
+frontend/                         # React Frontend
     └── src/
         ├── App.jsx                   # All routes defined here
         ├── api/
